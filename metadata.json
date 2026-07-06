@@ -1,0 +1,6 @@
+{
+  "name": "TOONHUB Digital Collector",
+  "description": "A vibrant, high-energy retail experience and interactive collector app centered on collectible character figurines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
